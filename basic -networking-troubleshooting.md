@@ -37,3 +37,45 @@ All commands were executed successfully. The exercises provided practical experi
 
 ## Conclusion
 This project improved my understanding of basic networking and developed practical skills relevant to entry-level IT Support and future cybersecurity learning.
+
+## Advanced Network Troubleshooting
+
+### 1. Checking IP Configuration
+Command:
+`ipconfig /all`
+
+Purpose: Displays detailed network configuration, including IP address, subnet mask, default gateway and DNS servers.
+
+### 2. Testing Network Connectivity
+Command:
+`ping 8.8.8.8`
+
+Purpose: Tests whether the computer can communicate with an external IP address.
+
+### 3. Testing DNS Resolution
+Command:
+`nslookup google.com`
+
+Purpose: Checks whether DNS can translate a domain name into an IP address.
+
+### 4. Tracing Network Routes
+Command:
+`tracert google.com`
+
+Purpose: Shows the network route taken by packets to reach a destination.
+
+### 5. Clearing DNS Cache
+Command:
+`ipconfig /flushdns`
+
+Purpose: Clears stored DNS records to help resolve certain DNS-related problems.
+
+### Troubleshooting Approach
+- Identify the network problem.
+- Check the IP configuration.
+- Test connectivity.
+- Investigate DNS resolution.
+- Apply the appropriate solution.
+- Retest the connection.
+
+
